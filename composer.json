@@ -1,6 +1,6 @@
 {
   "name": "liberusoftware/payment-paypal",
-  "description": "Unified PayPal merchant payment adapter implementing liberusoftware/payment-contracts.",
+  "description": "PayPal adapter that is not available: it does not call the PayPal API and claims no payment capability.",
   "version": "1.0.0",
   "type": "liberu-module",
   "license": "MIT",
