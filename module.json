@@ -3,7 +3,7 @@
   "name": "payment-paypal",
   "display_name": "Payment PayPal Adapter (unavailable)",
   "description": "PayPal adapter that is not available: it does not call the PayPal API and claims no payment capability.",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "category": "adapter",
   "provider": "Liberu\\Payment\\PayPal\\PayPalPaymentServiceProvider",
   "requires": {
