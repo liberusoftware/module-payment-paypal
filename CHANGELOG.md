@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.0.1
+- Tests: the capability test checks only the contracts the installed payment-contracts release defines, so the suite passes against 1.0.0, the oldest release this package supports. No change to the adapter.
+
 ## 2.0.0
 - Breaking: the adapter implements only `PaymentGatewayAdapterContract`. The intent, capture and refund, vault, webhook, dispute and settlement interfaces it used to implement are removed, so code calling those methods on it directly fails instead of receiving made-up results.
 - Breaking: `module.json` advertises no capability. `payments.gateway.paypal` is removed, so a module that requires it no longer resolves against this adapter. The features list says the adapter is unavailable.
